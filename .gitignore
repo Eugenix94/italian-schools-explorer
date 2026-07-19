@@ -1,0 +1,36 @@
+# Caches and logs
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+*.log
+
+# Environment variables
+.env
+.env.*
+
+# Large Datasets and local data folders
+backend/data/
+data/
+space/data/
+space/SIC_ANAGRAFE_COMPLETA.parquet
+*.parquet
+*.csv
+*.xlsx
+*.json
+!package.json
+!backend/package.json
+!discovered_links.json
+
+# JavaScript Dependencies
+node_modules/
+dist/
+.svelte-kit/
+.next/
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
